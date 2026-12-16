@@ -218,13 +218,15 @@
         spaces-left {
             bindings = <&kp LC(LEFT)>;
             key-positions = <2 11>;
-            require-prior-idle-ms = <125>;
+            timeout-ms = <30>;
+            require-prior-idle-ms = <250>;
         };
 
         spaces-right {
             bindings = <&kp LC(RIGHT)>;
             key-positions = <2 13>;
-            require-prior-idle-ms = <125>;
+            timeout-ms = <30>;
+            require-prior-idle-ms = <250>;
         };
 
         tab-prev {
